@@ -1,3 +1,5 @@
+
+
 # React-Router-Guarded-Routes
 
 > English | [简体中文](./README-zh_CN.md)
@@ -355,7 +357,7 @@ And it provides APIs for whether to run guard middleware and whether to display 
 import React from 'react'
 
 export interface GuardConfigProviderProps {
-  enableGuard?: (
+  enableGuards?: (
     location: ToGuardRouteOptions,
     prevLocation: FromGuardRouteOptions
   ) => Promise<boolean> | boolean
